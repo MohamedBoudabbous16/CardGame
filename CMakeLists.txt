@@ -1,0 +1,82 @@
+cmake_minimum_required(VERSION 3.31)
+project(CardGame)
+
+set(CMAKE_CXX_STANDARD 14)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+
+
+include_directories(.)
+include_directories(core)
+include_directories(engine)
+include_directories(ui)
+include_directories(Tests)
+
+add_executable(CardGame
+        core/Board.cpp
+        ui/ConsoleApp.h
+        core/Board.h
+        core/Card.cpp
+        core/Card.h
+        core/CardDeck.cpp
+        core/CardDeck.h
+        core/DeckFactory.cpp
+        core/DeckFactory.h
+        core/Exceptions.cpp
+        core/Exceptions.h
+        core/Player.cpp
+        core/Player.h
+        core/Position.cpp
+        core/Position.h
+        core/Rubis.cpp
+        core/Rubis.h
+        core/RubisDeck.cpp
+        core/RubisDeck.h
+        core/Types.cpp
+        core/Types.h
+        engine/BasicRules.cpp
+        engine/BasicRules.h
+        engine/CardEffect.cpp
+        engine/CardEffect.h
+        engine/CardEffectContext.cpp
+        engine/CardEffectContext.h
+        engine/CardEffectFactory.cpp
+        engine/CardEffectFactory.h
+        engine/CrabEffect.cpp
+        engine/CrabEffect.h
+        engine/ExpertRules.cpp
+        engine/ExpertRules.h
+        engine/Game.cpp
+        engine/Game.h
+        engine/OctopusEffect.cpp
+        engine/OctopusEffect.h
+        engine/PenguinEffect.cpp
+        engine/PenguinEffect.h
+        engine/RoundManager.cpp
+        engine/RoundManager.h
+        engine/Rules.cpp
+        engine/Rules.h
+        engine/TurnManager.cpp
+        engine/TurnManager.h
+        engine/TurtleEffect.cpp
+        engine/TurtleEffect.h
+        engine/WalrusEffect.cpp
+        engine/WalrusEffect.h
+        ui/ConsoleApp.cpp
+        ui/ConsoleApp.h
+        ui/DisplayMode.cpp
+        ui/DisplayMode.h
+        ui/DisplayStrategy.cpp
+        ui/DisplayStrategy.h
+        ui/ExpertDisplay.cpp
+        ui/ExpertDisplay.h
+        ui/InputReader.cpp
+        ui/InputReader.h
+        ui/NormalDisplay.cpp
+        ui/NormalDisplay.h
+        main.cpp
+        ui/ConsoleInputReader.cpp
+        ui/ConsoleInputReader.h
+        core/Identifiable.h
+        Tests/TestsModesJeu.cpp
+        Tests/TestsModesJeu.h
+)

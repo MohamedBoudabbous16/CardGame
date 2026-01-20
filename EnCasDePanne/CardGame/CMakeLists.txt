@@ -1,0 +1,80 @@
+cmake_minimum_required(VERSION 3.31)
+project(CardGame)
+
+set(CMAKE_CXX_STANDARD 14)
+
+include_directories(.)
+include_directories(src)
+include_directories(src/core)
+include_directories(src/engine)
+include_directories(src/ui)
+
+add_executable(CardGame
+        src/core/Board.cpp
+        src/ui/ConsoleApp.h
+        src/core/Board.h
+        src/core/Card.cpp
+        src/core/Card.h
+        src/core/CardDeck.cpp
+        src/core/CardDeck.h
+        src/core/DeckFactory.cpp
+        src/core/DeckFactory.h
+        src/core/Exceptions.cpp
+        src/core/Exceptions.h
+        src/core/Player.cpp
+        src/core/Player.h
+        src/core/Position.cpp
+        src/core/Position.h
+        src/core/Rubis.cpp
+        src/core/Rubis.h
+        src/core/RubisDeck.cpp
+        src/core/RubisDeck.h
+        src/core/Types.cpp
+        src/core/Types.h
+        src/engine/BasicRules.cpp
+        src/engine/BasicRules.h
+        src/engine/CardEffect.cpp
+        src/engine/CardEffect.h
+        src/engine/CardEffectContext.cpp
+        src/engine/CardEffectContext.h
+        src/engine/CardEffectFactory.cpp
+        src/engine/CardEffectFactory.h
+        src/engine/CrabEffect.cpp
+        src/engine/CrabEffect.h
+        src/engine/ExpertRules.cpp
+        src/engine/ExpertRules.h
+        src/engine/Game.cpp
+        src/engine/Game.h
+        src/engine/OctopusEffect.cpp
+        src/engine/OctopusEffect.h
+        src/engine/PenguinEffect.cpp
+        src/engine/PenguinEffect.h
+        src/engine/RoundManager.cpp
+        src/engine/RoundManager.h
+        src/engine/Rules.cpp
+        src/engine/Rules.h
+        src/engine/TurnManager.cpp
+        src/engine/TurnManager.h
+        src/engine/TurtleEffect.cpp
+        src/engine/TurtleEffect.h
+        src/engine/WalrusEffect.cpp
+        src/engine/WalrusEffect.h
+        src/ui/ConsoleApp.cpp
+        src/ui/ConsoleApp.h
+        src/ui/DisplayMode.cpp
+        src/ui/DisplayMode.h
+        src/ui/DisplayStrategy.cpp
+        src/ui/DisplayStrategy.h
+        src/ui/ExpertDisplay.cpp
+        src/ui/ExpertDisplay.h
+        src/ui/InputReader.cpp
+        src/ui/InputReader.h
+        src/ui/NormalDisplay.cpp
+        src/ui/NormalDisplay.h
+        src/main.cpp
+        src/ui/ConsoleInputReader.cpp
+        src/ui/ConsoleInputReader.h
+        src/core/Identifiable.h
+        src/Tests/TestsModesJeu.cpp
+        src/Tests/TestsModesJeu.h
+)
